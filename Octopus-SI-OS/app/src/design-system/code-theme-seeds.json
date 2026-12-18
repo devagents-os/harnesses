@@ -1,0 +1,591 @@
+{
+  "light": {
+    "absolutely": {
+      "accent": "#cc7d5e",
+      "ink": "#2d2d2b",
+      "semanticColors": {
+        "diffAdded": "#00c853",
+        "diffRemoved": "#ff5f38",
+        "skill": "#924ff7"
+      },
+      "surface": "#f9f9f7"
+    },
+    "catppuccin": {
+      "accent": "#8839ef",
+      "ink": "#4c4f69",
+      "palette": {
+        "blue": "#1e66f5",
+        "green": "#40a02b",
+        "orange": "#fe640b",
+        "purple": "#8839ef",
+        "red": "#d20f39",
+        "yellow": "#df8e1d"
+      },
+      "semanticColors": {
+        "diffAdded": "#40a02b",
+        "diffRemoved": "#d20f39",
+        "skill": "#924ff7"
+      },
+      "surface": "#eff1f5"
+    },
+    "codex": {
+      "accent": "#339cff",
+      "contrast": 45,
+      "fonts": {
+        "code": null,
+        "ui": null
+      },
+      "ink": "#1a1c1f",
+      "opaqueWindows": false,
+      "semanticColors": {
+        "diffAdded": "#00a240",
+        "diffRemoved": "#ba2623",
+        "skill": "#924ff7"
+      },
+      "surface": "#ffffff"
+    },
+    "everforest": {
+      "accent": "#93b259",
+      "ink": "#5c6a72",
+      "palette": {
+        "blue": "#3a94c5",
+        "green": "#8da101",
+        "orange": "#f57d26",
+        "purple": "#df69ba",
+        "red": "#f85552",
+        "yellow": "#dfa000"
+      },
+      "semanticColors": {
+        "diffAdded": "#8da101",
+        "diffRemoved": "#f85552",
+        "skill": "#924ff7"
+      },
+      "surface": "#fdf6e3"
+    },
+    "github": {
+      "accent": "#0969da",
+      "ink": "#1f2328",
+      "semanticColors": {
+        "diffAdded": "#1a7f37",
+        "diffRemoved": "#cf222e",
+        "skill": "#924ff7"
+      },
+      "surface": "#ffffff"
+    },
+    "gruvbox": {
+      "accent": "#458588",
+      "ink": "#3c3836",
+      "semanticColors": {
+        "diffAdded": "#3c3836",
+        "diffRemoved": "#cc241d",
+        "skill": "#924ff7"
+      },
+      "surface": "#fbf1c7"
+    },
+    "linear": {
+      "accent": "#5e6ad2",
+      "ink": "#1b1b1b",
+      "semanticColors": {
+        "diffAdded": "#52a450",
+        "diffRemoved": "#c94446",
+        "skill": "#924ff7"
+      },
+      "surface": "#fcfcfd",
+      "fonts": {
+        "ui": "Inter"
+      },
+      "opaqueWindows": true
+    },
+    "notion": {
+      "accent": "#3183d8",
+      "ink": "#37352f",
+      "semanticColors": {
+        "diffAdded": "#008000",
+        "diffRemoved": "#a31515",
+        "skill": "#924ff7"
+      },
+      "surface": "#ffffff",
+      "fonts": {
+        "code": null,
+        "ui": null
+      },
+      "opaqueWindows": true
+    },
+    "one": {
+      "accent": "#526fff",
+      "ink": "#383a42",
+      "semanticColors": {
+        "diffAdded": "#3bba54",
+        "diffRemoved": "#e45649",
+        "skill": "#924ff7"
+      },
+      "surface": "#fafafa"
+    },
+    "proof": {
+      "accent": "#3d755d",
+      "ink": "#2f312d",
+      "semanticColors": {
+        "diffAdded": "#3d755d",
+        "diffRemoved": "#ba2623",
+        "skill": "#924ff7"
+      },
+      "surface": "#f5f3ed",
+      "fonts": {
+        "code": null,
+        "ui": null
+      },
+      "opaqueWindows": false
+    },
+    "raycast": {
+      "accent": "#ff6363",
+      "ink": "#030303",
+      "semanticColors": {
+        "diffAdded": "#006b4f",
+        "diffRemoved": "#b12424",
+        "skill": "#924ff7"
+      },
+      "surface": "#ffffff",
+      "fonts": {
+        "code": "\"Jetbrains Mono\"",
+        "ui": "Inter"
+      },
+      "opaqueWindows": false
+    },
+    "rose-pine": {
+      "accent": "#d7827e",
+      "ink": "#575279",
+      "palette": {
+        "blue": "#56949f",
+        "green": "#286983",
+        "orange": "#d7827e",
+        "purple": "#907aa9",
+        "red": "#b4637a",
+        "yellow": "#ea9d34"
+      },
+      "semanticColors": {
+        "diffAdded": "#56949f",
+        "diffRemoved": "#797593",
+        "skill": "#924ff7"
+      },
+      "surface": "#faf4ed"
+    },
+    "solarized": {
+      "accent": "#b58900",
+      "ink": "#657b83",
+      "semanticColors": {
+        "diffAdded": "#859900",
+        "diffRemoved": "#dc322f",
+        "skill": "#924ff7"
+      },
+      "surface": "#fdf6e3"
+    },
+    "vercel": {
+      "accent": "#006aff",
+      "ink": "#171717",
+      "semanticColors": {
+        "diffAdded": "#28A948",
+        "diffRemoved": "#EB001D",
+        "skill": "#924ff7"
+      },
+      "surface": "#ffffff",
+      "contrast": 40,
+      "fonts": {
+        "code": "\"Geist Mono\", ui-monospace, \"SFMono-Regular\"",
+        "ui": "Geist, Inter"
+      },
+      "opaqueWindows": true
+    },
+    "vscode-plus": {
+      "accent": "#007acc",
+      "ink": "#000000",
+      "semanticColors": {
+        "diffAdded": "#008000",
+        "diffRemoved": "#ee0000",
+        "skill": "#924ff7"
+      },
+      "surface": "#ffffff"
+    },
+    "xcode": {
+      "accent": "#0e0eff",
+      "ink": "#000000",
+      "semanticColors": {
+        "diffAdded": "#00a240",
+        "diffRemoved": "#c41a16",
+        "skill": "#924ff7"
+      },
+      "surface": "#ffffff",
+      "fonts": {
+        "code": "\"SFMono-Regular\""
+      }
+    }
+  },
+  "dark": {
+    "absolutely": {
+      "accent": "#cc7d5e",
+      "ink": "#f9f9f7",
+      "semanticColors": {
+        "diffAdded": "#00c853",
+        "diffRemoved": "#ff5f38",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#2d2d2b"
+    },
+    "ayu": {
+      "accent": "#e6b450",
+      "ink": "#bfbdb6",
+      "semanticColors": {
+        "diffAdded": "#70bf56",
+        "diffRemoved": "#f26d78",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#10141c"
+    },
+    "catppuccin": {
+      "accent": "#cba6f7",
+      "ink": "#cdd6f4",
+      "palette": {
+        "blue": "#89b4fa",
+        "green": "#a6e3a1",
+        "orange": "#fab387",
+        "purple": "#cba6f7",
+        "red": "#f38ba8",
+        "yellow": "#f9e2af"
+      },
+      "semanticColors": {
+        "diffAdded": "#a6e3a1",
+        "diffRemoved": "#f38ba8",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#1e1e2e"
+    },
+    "codex": {
+      "accent": "#339cff",
+      "contrast": 60,
+      "fonts": {
+        "code": null,
+        "ui": null
+      },
+      "ink": "#ffffff",
+      "opaqueWindows": false,
+      "semanticColors": {
+        "diffAdded": "#40c977",
+        "diffRemoved": "#fa423e",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#181818"
+    },
+    "dracula": {
+      "accent": "#ff79c6",
+      "ink": "#f8f8f2",
+      "semanticColors": {
+        "diffAdded": "#50fa7b",
+        "diffRemoved": "#ff5555",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#282a36"
+    },
+    "everforest": {
+      "accent": "#a7c080",
+      "ink": "#d3c6aa",
+      "palette": {
+        "blue": "#7fbbb3",
+        "green": "#a7c080",
+        "orange": "#e69875",
+        "purple": "#d699b6",
+        "red": "#e67e80",
+        "yellow": "#dbbc7f"
+      },
+      "semanticColors": {
+        "diffAdded": "#a7c080",
+        "diffRemoved": "#e67e80",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#2d353b"
+    },
+    "github": {
+      "accent": "#1f6feb",
+      "ink": "#e6edf3",
+      "semanticColors": {
+        "diffAdded": "#3fb950",
+        "diffRemoved": "#f85149",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#0d1117"
+    },
+    "gruvbox": {
+      "accent": "#458588",
+      "ink": "#ebdbb2",
+      "semanticColors": {
+        "diffAdded": "#ebdbb2",
+        "diffRemoved": "#cc241d",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#282828"
+    },
+    "linear": {
+      "accent": "#606acc",
+      "ink": "#e3e4e6",
+      "semanticColors": {
+        "diffAdded": "#69c967",
+        "diffRemoved": "#ff7e78",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#0f0f11",
+      "fonts": {
+        "ui": "Inter"
+      },
+      "opaqueWindows": true
+    },
+    "lobster": {
+      "accent": "#ff5c5c",
+      "ink": "#e4e4e7",
+      "semanticColors": {
+        "diffAdded": "#22c55e",
+        "diffRemoved": "#ff5c5c",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#111827",
+      "fonts": {
+        "ui": "Satoshi"
+      }
+    },
+    "material": {
+      "accent": "#80cbc4",
+      "ink": "#eeffff",
+      "semanticColors": {
+        "diffAdded": "#c3e88d",
+        "diffRemoved": "#f07178",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#212121"
+    },
+    "matrix": {
+      "accent": "#1eff5a",
+      "ink": "#b8ffca",
+      "semanticColors": {
+        "diffAdded": "#1eff5a",
+        "diffRemoved": "#fa423e",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#040805",
+      "fonts": {
+        "code": null,
+        "ui": "ui-monospace, \"SFMono-Regular\", \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace"
+      },
+      "opaqueWindows": true
+    },
+    "monokai": {
+      "accent": "#99947c",
+      "ink": "#f8f8f2",
+      "semanticColors": {
+        "diffAdded": "#86b42b",
+        "diffRemoved": "#c4265e",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#272822"
+    },
+    "night-owl": {
+      "accent": "#44596b",
+      "ink": "#d6deeb",
+      "semanticColors": {
+        "diffAdded": "#c5e478",
+        "diffRemoved": "#ef5350",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#011627"
+    },
+    "nord": {
+      "accent": "#88c0d0",
+      "ink": "#d8dee9",
+      "palette": {
+        "blue": "#81a1c1",
+        "green": "#a3be8c",
+        "orange": "#d08770",
+        "purple": "#b48ead",
+        "red": "#bf616a",
+        "yellow": "#ebcb8b"
+      },
+      "semanticColors": {
+        "diffAdded": "#a3be8c",
+        "diffRemoved": "#bf616a",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#2e3440"
+    },
+    "notion": {
+      "accent": "#3183d8",
+      "ink": "#d9d9d8",
+      "semanticColors": {
+        "diffAdded": "#4ec9b0",
+        "diffRemoved": "#fa423e",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#191919",
+      "fonts": {
+        "code": null,
+        "ui": null
+      },
+      "opaqueWindows": true
+    },
+    "og": {
+      "accent": "#10a37f",
+      "ink": "#d1d5db",
+      "semanticColors": {
+        "diffAdded": "#65c99a",
+        "diffRemoved": "#f28b82",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#343541",
+      "fonts": {
+        "code": null,
+        "content": "Arial, sans-serif",
+        "ui": "Arial, sans-serif"
+      },
+      "opaqueWindows": true
+    },
+    "one": {
+      "accent": "#4d78cc",
+      "ink": "#abb2bf",
+      "semanticColors": {
+        "diffAdded": "#8cc265",
+        "diffRemoved": "#e05561",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#282c34"
+    },
+    "oscurange": {
+      "accent": "#f9b98c",
+      "ink": "#e6e6e6",
+      "semanticColors": {
+        "diffAdded": "#40c977",
+        "diffRemoved": "#fa423e",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#0b0b0f"
+    },
+    "raycast": {
+      "accent": "#ff6363",
+      "ink": "#fefefe",
+      "semanticColors": {
+        "diffAdded": "#59d499",
+        "diffRemoved": "#ff6363",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#101010",
+      "fonts": {
+        "code": "\"Jetbrains Mono\"",
+        "ui": "Inter"
+      },
+      "opaqueWindows": false
+    },
+    "rose-pine": {
+      "accent": "#ea9a97",
+      "ink": "#e0def4",
+      "palette": {
+        "blue": "#9ccfd8",
+        "green": "#3e8fb0",
+        "orange": "#ea9a97",
+        "purple": "#c4a7e7",
+        "red": "#eb6f92",
+        "yellow": "#f6c177"
+      },
+      "semanticColors": {
+        "diffAdded": "#9ccfd8",
+        "diffRemoved": "#908caa",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#232136"
+    },
+    "sentry": {
+      "accent": "#7055f6",
+      "ink": "#e6dff9",
+      "semanticColors": {
+        "diffAdded": "#8ee6d7",
+        "diffRemoved": "#fa423e",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#2d2935",
+      "fonts": {
+        "code": null,
+        "ui": null
+      }
+    },
+    "solarized": {
+      "accent": "#d30102",
+      "ink": "#839496",
+      "semanticColors": {
+        "diffAdded": "#859900",
+        "diffRemoved": "#dc322f",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#002b36"
+    },
+    "temple": {
+      "accent": "#e4f222",
+      "ink": "#c7e6da",
+      "semanticColors": {
+        "diffAdded": "#40c977",
+        "diffRemoved": "#fa423e",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#02120c"
+    },
+    "tokyo-night": {
+      "accent": "#3d59a1",
+      "ink": "#a9b1d6",
+      "palette": {
+        "blue": "#7aa2f7",
+        "green": "#41a6b5",
+        "orange": "#ff9e64",
+        "purple": "#9d7cd8",
+        "red": "#f7768e",
+        "yellow": "#e0af68"
+      },
+      "semanticColors": {
+        "diffAdded": "#449dab",
+        "diffRemoved": "#914c54",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#1a1b26"
+    },
+    "vercel": {
+      "accent": "#006efe",
+      "ink": "#ededed",
+      "semanticColors": {
+        "diffAdded": "#00AD3A",
+        "diffRemoved": "#F13342",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#000000",
+      "contrast": 50,
+      "fonts": {
+        "code": "\"Geist Mono\", ui-monospace, \"SFMono-Regular\"",
+        "ui": "Geist, Inter"
+      },
+      "opaqueWindows": true
+    },
+    "vscode-plus": {
+      "accent": "#007acc",
+      "ink": "#d4d4d4",
+      "semanticColors": {
+        "diffAdded": "#369432",
+        "diffRemoved": "#f44747",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#1e1e1e"
+    },
+    "xcode": {
+      "accent": "#5482ff",
+      "ink": "#ffffff",
+      "semanticColors": {
+        "diffAdded": "#67b7a4",
+        "diffRemoved": "#fc6a5d",
+        "skill": "#ad7bf9"
+      },
+      "surface": "#1f1f24",
+      "fonts": {
+        "code": "\"SFMono-Medium\""
+      }
+    }
+  }
+}

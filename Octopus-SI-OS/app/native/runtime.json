@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "electron": "45.5.0",
+  "node": "24.22.3",
+  "electron_archive_sha256": {
+    "darwin-arm64": "00d345b061064de7e6e2c02bec7ffa1adb7ef488fe4b673bd8ad3e059a182245",
+    "darwin-x64": "9ce4b0e25ce95e743b2d8f04ebfbfd76027060ff8b47829de22334fbdbdd4cc4"
+  },
+  "node_headers_sha256": "bc93bde109befc916a62348caae708a48f9550150d786398fea2d773607c18da"
+}

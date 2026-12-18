@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "version": "0.172.0",
+  "tag": "rust-v0.172.0",
+  "release_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+  "source_tag_object": "fc3036dba44468096953f0e832f3fecd3adc0228",
+  "platforms": {
+    "darwin-arm64": {
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-aarch64-apple-darwin.tar.gz",
+      "archive_sha256": "bd121f8abd6b28b3fc476da04a348e25a83e89eda19d39107f68f8e966053092",
+      "archive_bytes": 120160776,
+      "archive_entry": "codex-aarch64-apple-darwin",
+      "companions": {
+        "codex-code-mode-host": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-code-mode-host-aarch64-apple-darwin.tar.gz",
+          "archive_sha256": "eab24f88e6e20c881d8c11b7f70ee220fd19a94c586ec6bcead12a20e02cb6e4",
+          "archive_bytes": 25030784,
+          "archive_entry": "codex-code-mode-host-aarch64-apple-darwin"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-x86_64-apple-darwin.tar.gz",
+      "archive_sha256": "10a0972a1535206305e7b0ce2b096ddb4253542b4ac1599265b2d0c0898d278a",
+      "archive_bytes": 130339745,
+      "archive_entry": "codex-x86_64-apple-darwin",
+      "companions": {
+        "codex-code-mode-host": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-code-mode-host-x86_64-apple-darwin.tar.gz",
+          "archive_sha256": "8f937fe5fc032c2a5cbe401d44bbdbe16f642ef8a176e23b319f76f82b2ddf53",
+          "archive_bytes": 26995464,
+          "archive_entry": "codex-code-mode-host-x86_64-apple-darwin"
+        }
+      }
+    },
+    "linux-x64": {
+      "archive_entry": "codex-x86_64-unknown-linux-musl",
+      "archive_bytes": 125369335,
+      "archive_sha256": "a2342a8f7f68f088be30620ccfe9cb84162c93a6b56177855961cda3ed6be392",
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-x86_64-unknown-linux-musl.tar.gz",
+      "companions": {
+        "codex-code-mode-host": {
+          "archive_entry": "codex-code-mode-host-x86_64-unknown-linux-musl",
+          "archive_bytes": 27134394,
+          "archive_sha256": "20b0a4bcf332415a5997914c943d04af6c3627af0c379fdbf65400550e352bb4",
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz"
+        }
+      }
+    },
+    "linux-arm64": {
+      "archive_entry": "codex-aarch64-unknown-linux-musl",
+      "archive_bytes": 127043934,
+      "archive_sha256": "0b99526c185a4425fe96a2214fb7b6a6a7f7c1471883b7afbebe97e15e83e79e",
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-aarch64-unknown-linux-musl.tar.gz",
+      "companions": {
+        "codex-code-mode-host": {
+          "archive_entry": "codex-code-mode-host-aarch64-unknown-linux-musl",
+          "archive_bytes": 27289833,
+          "archive_sha256": "b6637ebaa353ea3a934d40e3751289a9a39ed81cf96fe3fa3afea11e3840dc68",
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz"
+        }
+      }
+    }
+  },
+  "schemas": {
+    "ClientRequest.json": "4128a81cf06664c486ac99ae2d9f25a126f2b0319edd91b049fe80a87c4737e2",
+    "ServerNotification.json": "860bc6c0543d9e31a5a2ae63d2fb3906a46eef54af11a8b0ff2adb44d81d3d3e",
+    "v2/ThreadStartParams.json": "1d41b8b95bcd810592eb66a1f2a12479543b3f50b9e5fc4a46c860c44333205c",
+    "v2/ThreadResumeParams.json": "462e7749c0ba1d3355850f495d9a7fb7763edae624ab185dbc9bc59aaf799655",
+    "v2/TurnStartParams.json": "b64078d4310cb1fa591c7f63344bed6b8c08d216f9f81d86c00045136187a2b6",
+    "v2/TurnSteerParams.json": "ba7034e96620c999cf0164f08bc753f58ff2b214f2025ab409f8ce42dc4cc708",
+    "v2/TurnSteerResponse.json": "866ba9a77c12b5d570c837d58f73bf40b24e50fa93404bdf792dd984d313b1aa",
+    "v2/ModelProviderCapabilitiesReadResponse.json": "96979d0111a38cb35a313e111c2f7c449441aee7fd51e1757f2d11c2213d4e77"
+  },
+  "legal": {
+    "LICENSE": {
+      "source_url": "https://raw.githubusercontent.com/openai/codex/rust-v0.172.0/LICENSE",
+      "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+    },
+    "NOTICE": {
+      "source_url": "https://raw.githubusercontent.com/openai/codex/rust-v0.172.0/NOTICE",
+      "sha256": "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915"
+    }
+  },
+  "notifications": {
+    "mirrored": [
+      "account/login/completed",
+      "account/rateLimits/updated",
+      "account/updated",
+      "app/list/updated",
+      "autoApprovalReview/strictReviewRequired",
+      "command/exec/outputDelta",
+      "configWarning",
+      "deprecationNotice",
+      "error",
+      "externalAgentConfig/import/completed",
+      "externalAgentConfig/import/progress",
+      "fs/changed",
+      "fuzzyFileSearch/sessionCompleted",
+      "fuzzyFileSearch/sessionUpdated",
+      "guardianWarning",
+      "hook/completed",
+      "hook/started",
+      "item/agentMessage/delta",
+      "item/autoApprovalReview/completed",
+      "item/autoApprovalReview/started",
+      "item/commandExecution/outputDelta",
+      "item/commandExecution/terminalInteraction",
+      "item/completed",
+      "item/fileChange/outputDelta",
+      "item/fileChange/patchUpdated",
+      "item/mcpToolCall/progress",
+      "item/plan/delta",
+      "item/reasoning/summaryPartAdded",
+      "item/reasoning/summaryTextDelta",
+      "item/reasoning/textDelta",
+      "item/started",
+      "mcpServer/event/stream/notification",
+      "mcpServer/oauthLogin/completed",
+      "mcpServer/startupStatus/updated",
+      "model/rerouted",
+      "model/safetyBuffering/updated",
+      "model/verification",
+      "modelProvider/authRecoveryCompleted",
+      "modelProvider/authRecoveryStarted",
+      "process/exited",
+      "process/outputDelta",
+      "remoteControl/status/changed",
+      "serverRequest/resolved",
+      "skills/changed",
+      "thread/archived",
+      "thread/closed",
+      "thread/compacted",
+      "thread/deleted",
+      "thread/environment/connected",
+      "thread/environment/disconnected",
+      "thread/goal/cleared",
+      "thread/goal/updated",
+      "thread/name/updated",
+      "thread/prediction/updated",
+      "thread/readState/changed",
+      "thread/realtime/closed",
+      "thread/realtime/error",
+      "thread/realtime/itemAdded",
+      "thread/realtime/outputAudio/delta",
+      "thread/realtime/sdp",
+      "thread/realtime/started",
+      "thread/realtime/transcript/delta",
+      "thread/realtime/transcript/done",
+      "thread/reverted",
+      "thread/settings/updated",
+      "thread/started",
+      "thread/status/changed",
+      "thread/tokenUsage/updated",
+      "thread/unarchived",
+      "turn/completed",
+      "turn/diff/updated",
+      "turn/moderationMetadata",
+      "turn/plan/updated",
+      "turn/started",
+      "warning",
+      "windows/worldWritableWarning",
+      "windowsSandbox/setupCompleted"
+    ],
+    "opt_out": [
+      "account/gatewayOAuth/changed",
+      "project/changed",
+      "thread/attachment/updated",
+      "thread/project/updated",
+      "thread/queue/changed",
+      "thread/realtime/item/completed",
+      "thread/realtime/item/started",
+      "thread/realtime/item/transcript/delta",
+      "thread/search/partial",
+      "thread/section/changed"
+    ]
+  }
+}
